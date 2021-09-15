@@ -13,3 +13,4 @@ Graphish-2 explores the use of Graph DB technology and its application to discov
 * List of projects linked to funding projects:
 * Structure of the department:
 * IMTS newsletters
+* GCconnex: https://search.open.canada.ca/en/od/?od-search-portal=Open%20Data&search_text=GCconnex
