@@ -4,7 +4,7 @@ Graphish-2 explores the use of Graph DB technology and its application to discov
 3. Add information about projects and people linked to them.
 
 
-#Data sources for graphish
+# Data sources for graphish
 * GEDS information. Planning to use GC API store to query this public database (have to be logged in to access): https://ssc-spc.api.canada.ca/en/detail?api=GEDS-SAGE 
 * DFO scientific articles: https://www.isdm-gdsi.gc.ca/csas-sccs/applications/Publications/index-eng.asp
 * Project descriptions: 
@@ -12,4 +12,4 @@ Graphish-2 explores the use of Graph DB technology and its application to discov
 * List of funding programs:
 * List of projects linked to funding projects:
 * Structure of the department:
-
+* IMTS newsletters
