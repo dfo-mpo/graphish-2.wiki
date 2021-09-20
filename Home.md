@@ -9,9 +9,9 @@ Graphish-2 explores the use of Graph DB technology and its application to discov
 * DFO CSAS articles: https://www.isdm-gdsi.gc.ca/csas-sccs/applications/Publications/index-eng.asp
 * List of funding programs:
 * List of projects linked to funding projects:
-   *BC Salmon Restoration Fund: 
+> * BC Salmon Restoration Fund: 
 https://www.dfo-mpo.gc.ca/fisheries-peches/initiatives/fish-fund-bc-fonds-peche-cb/projects-projets-eng.html
-   *Ghost Gear Fund:
+> * Ghost Gear Fund:
 https://www.dfo-mpo.gc.ca/fisheries-peches/management-gestion/ghostgear-equipementfantome/program-programme/projects-projets-eng.html
 
 * Structure of the department:
