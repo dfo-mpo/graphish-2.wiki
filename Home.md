@@ -3,8 +3,19 @@ Graphish-2 explores the use of Graph DB technology and its application to discov
 2. Enrich above information with scientist's published research.
 3. Add information about projects and people linked to them.
 
+From logical data point of view, we are trying to link 
+`people -> organizational structure -> organizational goals (hierarchy, from high-level to goals of branches/teams) -> goal execution -> results `
 
-# Data sources for graphish
+To present and link this information in a graph, we need the following data sources:
+* People + organizational structure: GEDS
+* Organizational goals
+* Linking org goals to org structure
+* Goal execution
+* Linking goals to execution
+* Results
+* Linking results to execution
+
+# Data sources reference
 * GEDS information. Planning to use GC API store to query this public database (have to be logged in to access): https://ssc-spc.api.canada.ca/en/detail?api=GEDS-SAGE 
 * DFO CSAS articles: https://www.isdm-gdsi.gc.ca/csas-sccs/applications/Publications/index-eng.asp
 * List of funding programs:
